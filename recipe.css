@@ -1,0 +1,25 @@
+h3{
+    
+    font-family:Chalkduster, fantasy
+}
+h2{
+    color: rgb(181, 40, 228);
+    font-family:Chalkduster, fantasy
+}
+p{
+    font-family: 'Times New Roman', Times, serif;
+    font-style: oblique
+    
+}
+h1{
+   color: rgb(201, 68, 128);
+   
+   font-family:Trattatello, fantasy
+   
+}
+li{
+    font-family: URW Chancery L, cursive;
+}
+body {
+  background-color: rgb(237, 191, 231);
+}
